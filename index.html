@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Quiz Tech — TI, Programação e IA</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#071428" />
+  <link rel="icon" href="icon-192.png" />
+</head>
+<body>
+  <div class="quiz-container fade">
+    <h1>💻 Quiz Tech</h1>
+
+    <!-- Tela de instruções / seleção -->
+    <div id="menu">
+      <h2>Teste seus conhecimentos em TI, Programação e IA</h2>
+      <p class="small">Cada rodada: <strong>5 perguntas</strong>. Boa sorte!</p>
+      <button class="mode-btn" id="start-btn">Começar</button>
+    </div>
+
+    <!-- Tela do quiz -->
+    <div id="quiz" class="hidden">
+      <h2 id="question">Pergunta aqui...</h2>
+      <div id="answer-buttons"></div>
+      <button id="next-btn">Próxima Pergunta</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
